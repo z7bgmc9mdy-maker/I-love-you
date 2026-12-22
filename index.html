@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08060b">
+<title>Madam Garuu ✨</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <p class="top">✦ &nbsp; A LITTLE UNIVERSE FOR YOU &nbsp; ✦</p>
+  <section class="portrait" aria-label="Portrait surrounded by a readable love-note mosaic">
+    <img id="herPhoto" src="./assets/her-photo.jpg" alt="Portrait">
+    <canvas id="mosaic" aria-hidden="true"></canvas>
+    <p id="photoError" hidden>Photo not loading. Check that the image is uploaded at assets/her-photo.jpg.</p>
+  </section>
+  <p class="eyebrow">A LITTLE REMINDER</p>
+  <h1>Some smiles make<br>ordinary moments magical. <span>✧</span></h1>
+  <p class="dedication">Madam Garuu 🖤🤌</p>
+  <p class="quote">“Your smile has a way of making even the simplest day feel special.”</p>
+  <div class="music">
+    <button id="chooseSong" type="button">♫ Choose our song</button>
+    <button id="playSong" type="button" disabled>Play song</button>
+    <input id="songFile" type="file" accept="audio/*" hidden>
+    <audio id="audio" loop></audio>
+  </div>
+  <p class="hint">Choose a song from your phone. It will repeat while this page is open.</p>
+  <footer>MADE WITH LOVE · MK</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
